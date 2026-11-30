@@ -472,6 +472,14 @@ button:focus::after {
   }
 }
 
+// Comment link button - match share button shape
+.page__comment-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
 // Author tagline - simple line
 .author__tagline {
   font-size: inherit;
