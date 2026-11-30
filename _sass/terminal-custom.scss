@@ -305,6 +305,12 @@ article.page,
 
 .page__content a:hover {
   color: #00ff41 !important;
+  text-decoration: none !important;
+}
+
+/* Remove underline on hover for all links except buttons */
+a:not(.btn):hover {
+  text-decoration: none !important;
 }
 
 /* ==========================================================================
