@@ -445,7 +445,7 @@ button:focus::after {
   51%, 100% { opacity: 0; }
 }
 
-// Share buttons uniform width
+// Share buttons - stretch/shrink with text length
 .page__share {
   display: flex;
   flex-wrap: wrap;
@@ -459,8 +459,6 @@ button:focus::after {
   
   .btn {
     flex: 1 1 auto;
-    min-width: 120px;
-    max-width: 180px;
     justify-content: center;
     white-space: nowrap;
     padding: 0.5rem 0.75rem;
