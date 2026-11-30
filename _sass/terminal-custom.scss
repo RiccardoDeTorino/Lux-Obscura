@@ -230,6 +230,8 @@ article.page,
   background: #0d1a0d !important;
   color: #00ff41 !important;
   transition: all 0.2s ease !important;
+  padding: 0.5em 1em !important;
+  font-size: $type-size-6 !important;
 }
 
 .btn--matrix:hover {
@@ -241,6 +243,22 @@ article.page,
 
 .btn--matrix i {
   margin-right: 0.5em !important;
+}
+
+/* Button size variants */
+.btn--matrix-small {
+  font-size: $type-size-7 !important;
+  padding: 0.4em 0.8em !important;
+}
+
+.btn--matrix-medium {
+  font-size: $type-size-6 !important;
+  padding: 0.5em 1em !important;
+}
+
+.btn--matrix-large {
+  font-size: $type-size-5 !important;
+  padding: 0.6em 1.2em !important;
 }
 
 /* Post content text - white for readability */

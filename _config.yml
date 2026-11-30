@@ -66,6 +66,7 @@ comments:
 comment_link:
   url: "https://matrix.to/#/#thegoodthebadtheugly:unredacted.org"
   text: "Leave Your Comments"  # button text (optional, defaults to "Comments")
+  size: medium  # button size: small, medium, large (optional, defaults to medium which matches share buttons)
 
 # Comments providers
 comments:
