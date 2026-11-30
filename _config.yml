@@ -64,9 +64,9 @@ comments:
 
 # Comment link (button between article and tags)
 comment_link:
-  url: "https://matrix.to/#/#thegoodthebadtheugly:unredacted.org"
+  url: "https://matrix.to/#/#LaColubra:unredacted.org"
   text: "Leave Your Comments"  # button text (optional, defaults to "Comments")
-  size: large  # button size: small, medium, large (optional, defaults to medium which matches share buttons)
+  size: small  # button size: small, medium, large (optional, defaults to medium which matches share buttons)
 
 # Comments providers
 comments:
