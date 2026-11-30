@@ -68,7 +68,7 @@ layout: default
       <footer class="page__meta">
         {% if site.comment_link.url %}
           <div class="page__comment-link">
-            <a href="{{ site.comment_link.url }}" class="btn btn--matrix{% if site.comment_link.size == 'small' %} btn--matrix-small{% endif %}{% if site.comment_link.size == 'large' %} btn--matrix-large{% endif %}" target="_blank" rel="noopener">
+            <a href="{{ site.comment_link.url }}" class="btn btn--matrix" target="_blank" rel="noopener">
               <i class="fas fa-fw fa-comments" aria-hidden="true"></i> <span>{{ site.comment_link.text | default: "Comments" }}</span>
             </a>
           </div>
