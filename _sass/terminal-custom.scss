@@ -313,6 +313,15 @@ a:not(.btn):hover {
   text-decoration: none !important;
 }
 
+/* Remove animated underline on nav links */
+.greedy-nav .visible-links a::before {
+  display: none !important;
+}
+
+.greedy-nav .visible-links a:hover::before {
+  display: none !important;
+}
+
 /* ==========================================================================
    Teaser Image (Grid View - Home/Archive Pages)
    ========================================================================== */
